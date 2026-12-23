@@ -1,0 +1,6 @@
+{
+  "name": "CatatKas",
+  "description": "Aplikasi pencatat keuangan otomatis dari notifikasi bank dan e-wallet Indonesia, input tunai manual, serta backup & restore JSON via Google Drive API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

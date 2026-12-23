@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">CatatKas</string>
+    <string name="notification_listener_label">CatatKas — Pembaca Notifikasi Transaksi</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="tab_report">Laporan</string>
+    <string name="tab_settings">Cadangan</string>
+    <string name="action_add_transaction">Catat</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_undo">Urungkan</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_connect_drive">Hubungkan Google Drive</string>
+    <string name="action_backup_drive">Upload Backup ke Drive</string>
+    <string name="action_disconnect_drive">Putuskan Akun</string>
+    <string name="action_export_local">Export File Lokal</string>
+    <string name="action_import_local">Import File Lokal</string>
+    <string name="action_open_notification_access">Buka Akses Notifikasi</string>
+    <string name="action_test_parser">Uji Pembaca Notifikasi</string>
+    <string name="error_invalid_amount">Masukkan nominal lebih dari Rp 0</string>
+    <string name="error_empty_title">Masukkan judul atau keterangan transaksi</string>
+    <string name="error_invalid_backup_json">File backup JSON tidak valid atau rusak</string>
+</resources>
